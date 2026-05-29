@@ -105,11 +105,11 @@ export const Skills = () => {
                 <CardContent className="p-6">
                   <div className="space-y-3">
                     <h4 className="text-lg font-semibold text-neon-blue group-hover:text-neon-cyan transition-colors">
-                      🚀 Move Language Expert
+                      🚀 TypeScript & Next.js Expert
                     </h4>
                     <p className="text-muted-foreground">
-                      Deep expertise in Move programming for Sui and Aptos ecosystems. 
-                      Building secure, efficient smart contracts with advanced Move patterns.
+                      Deep expertise in modern JavaScript frameworks and TypeScript ecosystems.
+                      Building scalable, type-safe applications with advanced patterns and best practices.
                     </p>
                   </div>
                 </CardContent>
@@ -122,8 +122,8 @@ export const Skills = () => {
                       ⚡ Full-Stack Mastery
                     </h4>
                     <p className="text-muted-foreground">
-                      From smart contract architecture to responsive React UIs. 
-                      End-to-end development with modern TypeScript and Next.js.
+                      From backend APIs to responsive React UIs.
+                      End-to-end development with modern TypeScript, Next.js, and Python.
                     </p>
                   </div>
                 </CardContent>
@@ -136,8 +136,8 @@ export const Skills = () => {
                       🎨 UI/UX Excellence
                     </h4>
                     <p className="text-muted-foreground">
-                      Creating beautiful, intuitive interfaces that make complex Web3 
-                      interactions feel simple and delightful for users.
+                      Creating beautiful, intuitive interfaces that make complex
+                      consumer experiences feel simple and delightful for users.
                     </p>
                   </div>
                 </CardContent>
@@ -150,8 +150,8 @@ export const Skills = () => {
                       🤖 AI Integration
                     </h4>
                     <p className="text-muted-foreground">
-                      Pioneering the integration of AI with blockchain technology. 
-                      Building intelligent DApps that adapt and learn from user behavior.
+                      Pioneering the integration of AI into consumer applications.
+                      Building intelligent apps that adapt and learn from user behavior.
                     </p>
                   </div>
                 </CardContent>
@@ -180,12 +180,12 @@ export const Skills = () => {
           
           <div className="flex flex-wrap justify-center gap-4">
             {[
-              "Certified Solidity Developer",
-              "Move Language Specialist", 
+              "Full Stack Developer",
+              "TypeScript Specialist",
               "AWS Solutions Architect",
               "React Expert Certification",
-              "Blockchain Security Expert",
-              "DeFi Protocol Specialist"
+              "AI Integration Expert",
+              "E-Commerce Developer"
             ].map((cert, index) => (
               <motion.div
                 key={cert}

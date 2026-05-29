@@ -2,8 +2,8 @@ export const structuredData = {
   "@context": "https://schema.org",
   "@type": "Person",
   "name": "George Links",
-  "jobTitle": "Full Stack Web3 Developer",
-  "description": "Expert Full Stack Web3 Developer with 5+ years experience in Solidity, Rust, Move, and blockchain technologies.",
+  "jobTitle": "Full Stack Developer",
+  "description": "Expert Full Stack Developer with 5+ years experience building AI-powered consumer apps, e-commerce platforms, and modern web applications.",
   "url": "https://george1.space",
   "image": "https://george1.space/george1.space.logo.jpg",
   "sameAs": [
@@ -11,42 +11,42 @@ export const structuredData = {
     "https://www.linkedin.com/in/george-spasov-new/"
   ],
   "knowsAbout": [
-    "Web3 Development",
-    "Blockchain Technology",
+    "AI Integration",
+    "Consumer App Development",
+    "E-Commerce Development",
+    "TypeScript",
+    "React",
+    "Next.js",
+    "Python",
+    "UI/UX Design",
+    "Stripe Integration",
+    "Web Development",
     "Solidity",
-    "Rust",
-    "Move",
-    "Smart Contracts",
-    "DeFi",
-    "Ethereum",
-    "Solana",
-    "Sui",
-    "Aptos",
-    "AI Web3",
-    "Decentralized Applications"
+    "Rust"
   ],
   "hasOccupation": {
     "@type": "Occupation",
-    "name": "Full Stack Web3 Developer",
-    "description": "Develops decentralized applications, smart contracts, and blockchain solutions",
+    "name": "Full Stack Developer",
+    "description": "Develops AI-powered consumer applications, e-commerce platforms, and modern web solutions",
     "skills": [
-      "Solidity",
-      "Rust", 
-      "Move",
       "TypeScript",
       "React",
       "Next.js",
-      "Blockchain Development",
-      "Smart Contracts",
-      "DeFi Protocols"
+      "Python",
+      "AI/ML Integration",
+      "E-Commerce Development",
+      "UI/UX Design",
+      "Stripe Integration",
+      "Solidity",
+      "Rust"
     ]
   },
   "alumniOf": {
     "@type": "Organization",
-    "name": "Web3 Development"
+    "name": "Software Engineering"
   },
   "worksFor": {
     "@type": "Organization",
-    "name": "Freelance Web3 Developer"
+    "name": "Freelance Full Stack Developer"
   }
 }

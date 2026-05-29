@@ -6,27 +6,24 @@ const inter = Inter({ subsets: ['latin'] })
 
 export const metadata: Metadata = {
   title: {
-    default: 'George - Full Stack Web3 Developer | Blockchain & Smart Contracts Expert',
-    template: '%s | George - Web3 Developer'
+    default: 'George - Full Stack Developer | AI, E-Commerce & Consumer Apps',
+    template: '%s | George - Developer'
   },
-  description: 'Expert Full Stack Web3 Developer with 5+ years experience in Solidity, Rust, Move, and blockchain technologies. Specializing in DeFi protocols, smart contracts, and AI-powered Web3 solutions.',
+  description: 'Expert Full Stack Developer with 5+ years experience building AI-powered consumer apps, e-commerce platforms, and modern web applications using TypeScript, Next.js, React, and Python.',
   keywords: [
-    'Web3 Developer',
-    'Blockchain Developer', 
-    'Solidity Developer',
-    'Rust Developer',
-    'Move Developer',
-    'Smart Contracts',
-    'DeFi Developer',
     'Full Stack Developer',
-    'Ethereum Developer',
-    'Solana Developer',
-    'Sui Developer',
-    'Aptos Developer',
-    'AI Web3',
-    'Decentralized Applications',
+    'AI Developer',
+    'E-Commerce Developer',
+    'Consumer App Developer',
+    'TypeScript Developer',
+    'Next.js Developer',
+    'React Developer',
+    'Web Developer',
+    'UI/UX Developer',
+    'Stripe Integration',
+    'Python Developer',
     'George Links',
-    'Web3 Portfolio'
+    'Portfolio'
   ],
   authors: [{ name: 'George Links', url: 'https://george1.space' }],
   creator: 'George Links',
@@ -52,24 +49,24 @@ export const metadata: Metadata = {
     type: 'website',
     locale: 'en_US',
     url: 'https://george1.space',
-    title: 'George - Full Stack Web3 Developer | Blockchain Expert',
-    description: 'Expert Full Stack Web3 Developer with 5+ years experience in Solidity, Rust, Move, and blockchain technologies. Specializing in DeFi protocols, smart contracts, and AI-powered Web3 solutions.',
+    title: 'George - Full Stack Developer | AI, E-Commerce & Consumer Apps',
+    description: 'Expert Full Stack Developer with 5+ years experience building AI-powered consumer apps, e-commerce platforms, and modern web applications.',
     siteName: 'George Links Portfolio',
     images: [
       {
         url: 'https://george1.space/george1.space.logo.jpg',
         width: 1200,
         height: 630,
-        alt: 'George - Full Stack Web3 Developer',
+        alt: 'George - Full Stack Developer',
       },
     ],
   },
   twitter: {
     card: 'summary_large_image',
-    title: 'George - Full Stack Web3 Developer | Blockchain Expert',
-    description: 'Expert Full Stack Web3 Developer with 5+ years experience in Solidity, Rust, Move, and blockchain technologies.',
+    title: 'George - Full Stack Developer | AI, E-Commerce & Consumer Apps',
+    description: 'Expert Full Stack Developer with 5+ years experience building AI-powered consumer apps, e-commerce platforms, and modern web applications.',
     images: ['https://george1.space/george1.space.logo.jpg'],
-    creator: '@georgelinks',
+    creator: '@georglinks',
   },
   alternates: {
     canonical: 'https://george1.space',

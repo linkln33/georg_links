@@ -7,16 +7,16 @@ import { ChevronDown, Play, Code, Terminal } from "lucide-react"
 
 const codeSnippet = `const developer = {
   name: "Georg Links",
-  role: "Full Stack Web3 Developer",
+  role: "Full Stack Developer",
   experience: "5+ years",
   specialties: [
-    "Smart Contracts",
-    "DeFi Protocols", 
-    "Move Language",
-    "Solidity & Rust",
+    "AI Integration",
+    "E-Commerce Platforms",
+    "Consumer Apps",
+    "TypeScript & Next.js",
     "Modern UI/UX"
   ],
-  currentFocus: "Building the future of Web3",
+  currentFocus: "Building intelligent consumer experiences",
   availability: "Open for opportunities"
 };`
 
@@ -76,7 +76,7 @@ export const Hero = () => {
               </h1>
               <div className="mt-8 lg:mt-16">
                 <h2 className="text-2xl sm:text-3xl lg:text-4xl font-semibold text-neon-purple">
-                  Full Stack Web3 Developer
+                  Full Stack Developer
                 </h2>
               </div>
             </motion.div>
@@ -89,10 +89,10 @@ export const Hero = () => {
               className="text-lg sm:text-xl lg:text-2xl text-muted-foreground leading-relaxed max-w-lg mx-auto lg:mx-0"
             >
               5+ years building{" "}
-              <span className="text-neon-cyan font-semibold">decentralized apps</span>,{" "}
-              <span className="text-neon-pink font-semibold">smart contracts</span>, and{" "}
-              <span className="text-neon-green font-semibold">modern UIs</span> using
-              Solidity, Rust, Move, and AI-powered solutions.
+              <span className="text-neon-cyan font-semibold">consumer apps</span>,{" "}
+              <span className="text-neon-pink font-semibold">e-commerce platforms</span>, and{" "}
+              <span className="text-neon-green font-semibold">AI-powered solutions</span> using
+              TypeScript, Next.js, and modern frameworks.
             </motion.p>
 
             {/* CTA Buttons */}

@@ -67,8 +67,8 @@ export const Footer = () => {
                 </div>
               </div>
               <p className="text-muted-foreground text-sm leading-relaxed">
-                Full Stack Web3 Developer specializing in smart contracts, 
-                DeFi protocols, and AI-powered blockchain solutions.
+                Full Stack Developer specializing in AI integration,
+                e-commerce platforms, and consumer-facing web applications.
               </p>
               <div className="flex items-center gap-2 text-sm">
                 <div className="w-2 h-2 bg-neon-green rounded-full animate-pulse"></div>
@@ -119,14 +119,14 @@ export const Footer = () => {
               <h4 className="text-lg font-semibold text-neon-pink">#</h4>
               <div className="grid grid-cols-2 gap-2 text-sm">
                 {[
-                  "Move Language",
-                  "Solidity",
-                  "Rust",
+                  "AI / ML",
                   "TypeScript",
                   "React / Next.js",
-                  "AI / ML",
-                  "Sui & Aptos",
-                  "Ethereum"
+                  "Python",
+                  "Stripe",
+                  "E-Commerce",
+                  "Solidity",
+                  "Rust"
                 ].map((tech) => (
                   <div key={tech} className="flex items-center gap-2">
                     <Zap className="w-3 h-3 text-neon-pink" />

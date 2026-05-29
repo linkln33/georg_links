@@ -17,20 +17,20 @@ import {
 const highlights = [
   {
     icon: Code,
-    title: "Smart Contract Expert",
-    description: "Architecting secure, gas-optimized contracts across multiple blockchains",
+    title: "Full Stack Engineer",
+    description: "Building scalable, high-performance applications with modern tech stacks",
     color: "text-neon-blue"
   },
   {
     icon: Coins,
-    title: "DeFi Specialist",
-    description: "Building yield farming, AMMs, and advanced financial protocols",
+    title: "E-Commerce Specialist",
+    description: "Creating seamless shopping experiences with Stripe, inventory, and analytics",
     color: "text-neon-green"
   },
   {
     icon: Gamepad2,
-    title: "GameFi Developer",
-    description: "Creating immersive blockchain games with player-owned economies",
+    title: "AI Integration Expert",
+    description: "Leveraging AI/ML to build intelligent, automated consumer experiences",
     color: "text-neon-pink"
   },
   {
@@ -42,10 +42,10 @@ const highlights = [
 ]
 
 const achievements = [
-  { icon: Award, text: "Top 1% Blockchain Developer", color: "text-neon-blue" },
-  { icon: Globe, text: "50+ Deployed Smart Contracts", color: "text-neon-green" },
+  { icon: Award, text: "Top 1% Full Stack Developer", color: "text-neon-blue" },
+  { icon: Globe, text: "50+ Projects Delivered", color: "text-neon-green" },
   { icon: Users, text: "10M+ Users Served", color: "text-neon-pink" },
-  { icon: Zap, text: "$100M+ TVL Managed", color: "text-neon-cyan" }
+  { icon: Zap, text: "5+ Years Experience", color: "text-neon-cyan" }
 ]
 
 export const About = () => {
@@ -63,7 +63,7 @@ export const About = () => {
             About Me
           </h2>
           <p className="text-xl text-muted-foreground max-w-3xl mx-auto leading-relaxed">
-            Passionate about building the future of decentralized technology with clean code and innovative solutions
+            Passionate about building intelligent consumer experiences with clean code and innovative solutions
           </p>
         </motion.div>
 
@@ -79,8 +79,8 @@ export const About = () => {
             <div className="relative">
               <div className="w-96 h-96 rounded-3xl overflow-hidden border-4 border-neon-blue/50 shadow-2xl">
                 <img 
-                  src="https://github.com/linkln33.png" 
-                  alt="Georg Links - Full Stack Web3 Developer"
+                  src="https://github.com/linkln33.png"
+                  alt="Georg Links - Full Stack Developer"
                   className="w-full h-full object-cover"
                 />
               </div>
@@ -101,27 +101,27 @@ export const About = () => {
           >
             <div className="space-y-4">
               <h3 className="text-3xl lg:text-4xl font-semibold text-neon-blue leading-tight">
-                Full Stack Web3 Developer
+                Full Stack Developer
               </h3>
               
               <p className="text-lg text-muted-foreground leading-relaxed">
-                With over 5 years of experience in blockchain development, I specialize in creating 
-                <span className="text-neon-cyan font-semibold"> production-ready decentralized applications</span> 
-                that push the boundaries of what&apos;s possible in Web3.
+                With over 5 years of experience in full-stack development, I specialize in creating
+                <span className="text-neon-cyan font-semibold"> production-ready consumer applications</span>
+                that blend cutting-edge AI, seamless e-commerce, and delightful user experiences.
               </p>
 
               <p className="text-lg text-muted-foreground leading-relaxed">
-                My expertise spans across multiple blockchain ecosystems, from 
-                <span className="text-neon-green font-semibold"> Ethereum and Solana</span> to emerging 
-                platforms like <span className="text-neon-pink font-semibold">Sui and Aptos</span>. 
+                My expertise spans across <span className="text-neon-green font-semibold">AI integration</span>,
+                <span className="text-neon-pink font-semibold">e-commerce platforms</span>, and
+                <span className="text-neon-blue font-semibold">consumer-facing web apps</span>.
                 I&apos;m passionate about building secure, scalable solutions that deliver real value to users.
               </p>
 
               <p className="text-lg text-muted-foreground leading-relaxed">
-                When I&apos;m not coding smart contracts, you&apos;ll find me exploring the intersection of 
-                <span className="text-neon-purple font-semibold"> AI and blockchain technology</span>, 
-                always looking for innovative ways to enhance user experiences and create more 
-                intelligent decentralized systems.
+                When I&apos;m not building products, you&apos;ll find me exploring the intersection of
+                <span className="text-neon-purple font-semibold"> AI and consumer technology</span>,
+                always looking for innovative ways to enhance user experiences and create more
+                intelligent, engaging applications.
               </p>
             </div>
 
@@ -130,8 +130,8 @@ export const About = () => {
               <h4 className="text-lg font-semibold text-foreground">Core Technologies</h4>
               <div className="flex flex-wrap gap-1.5 text-xs">
                 {[
-                  "Move", "Solidity", "Rust", "TypeScript", "React", "Next.js", 
-                  "Node.js", "Python", "Sui", "Aptos", "Ethereum", "Solana"
+                  "AI/ML Integration", "TypeScript", "React", "Next.js",
+                  "Node.js", "Python", "Stripe", "E-Commerce", "Tailwind CSS", "UI/UX", "Solidity", "Rust"
                 ].map((tech) => (
                   <Badge 
                     key={tech} 

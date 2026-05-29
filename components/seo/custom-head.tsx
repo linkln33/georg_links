@@ -11,7 +11,7 @@ export default function CustomHead() {
       <meta property="og:updated_time" content={new Date().toISOString()} />
       
       {/* Twitter specific meta tags */}
-      <meta name="twitter:image:alt" content="George - Full Stack Web3 Developer" />
+      <meta name="twitter:image:alt" content="George - Full Stack Developer" />
       <meta name="twitter:site" content="@georgelinks" />
       
       {/* Additional meta tags for better SEO */}

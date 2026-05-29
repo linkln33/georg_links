@@ -165,7 +165,7 @@ export const Contact = () => {
                   <div className="space-y-6 flex-1 flex flex-col">
                     <div className="text-center">
                       <p className="text-sm text-muted-foreground mb-4">
-                        Have a Web3 project in mind? Fill out the form below and I&apos;ll get back to you within 24 hours with a detailed proposal.
+                        Have a project in mind? Fill out the form below and I&apos;ll get back to you within 24 hours with a detailed proposal.
                       </p>
                     </div>
                     
@@ -213,13 +213,13 @@ export const Contact = () => {
                             className="w-full px-3 py-2 bg-background border border-neon-blue/30 rounded-md focus:border-neon-cyan focus:ring-1 focus:ring-neon-cyan/20 transition-colors text-foreground text-sm"
                           >
                             <option value="">Select project type</option>
-                            <option value="smart-contract">Smart Contract Development</option>
-                            <option value="dapp">DApp Development</option>
-                            <option value="defi">DeFi Protocol</option>
-                            <option value="nft">NFT Marketplace</option>
-                            <option value="gamefi">GameFi Platform</option>
+                            <option value="consumer-app">Consumer App</option>
+                            <option value="e-commerce">E-Commerce Platform</option>
+                            <option value="ai-integration">AI Integration</option>
+                            <option value="web-app">Web Application</option>
+                            <option value="dapp">DApp / Web3</option>
                             <option value="consulting">Technical Consulting</option>
-                            <option value="audit">Security Audit</option>
+                            <option value="ui-ux">UI/UX Design</option>
                             <option value="other">Other</option>
                           </select>
                         </div>
@@ -340,7 +340,7 @@ export const Contact = () => {
                         </Badge>
                       </div>
                       <p className="text-sm text-muted-foreground mb-3">
-                        Ready to discuss your Web3 project? Let&apos;s schedule a discovery call to explore how I can help bring your vision to life.
+                        Ready to discuss your project? Let&apos;s schedule a discovery call to explore how I can help bring your vision to life.
                       </p>
                     </div>
                     

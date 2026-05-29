@@ -1,14 +1,14 @@
 # Georg Links - Personal Portfolio
 
-A modern, colorful personal portfolio website showcasing Full Stack & Web3 development expertise. Built with Next.js, TypeScript, Tailwind CSS, and Framer Motion.
+A modern, colorful personal portfolio website showcasing Full Stack, AI integration, and e-commerce development expertise. Built with Next.js, TypeScript, Tailwind CSS, and Framer Motion.
 
 ## 🚀 Features
 
 - **Hero Section** with animated code typing effect and neon aesthetics
 - **About Section** highlighting professional experience and expertise
 - **Skills Section** with animated progress bars and colorful gradients
-- **Projects Section** featuring a grid of Web3 and blockchain projects
-- **AI × Web3 Section** showcasing innovative AI-blockchain integrations
+- **Projects Section** featuring a grid of consumer apps, e-commerce platforms, and AI-powered projects
+- **AI Integration Section** showcasing innovative AI-powered solutions
 - **Contact Section** with interactive form and social links
 - **Responsive Design** optimized for all devices
 - **Smooth Animations** using Framer Motion

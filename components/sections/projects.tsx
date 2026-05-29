@@ -190,7 +190,7 @@ export const Projects = () => {
             Featured Projects
           </h2>
           <p className="text-xl text-muted-foreground max-w-3xl mx-auto leading-relaxed mb-8">
-            A showcase of production-ready Web3 applications and smart contracts
+            A showcase of production-ready consumer apps, e-commerce platforms, and AI-powered solutions
           </p>
 
           {/* Filter Buttons */}
