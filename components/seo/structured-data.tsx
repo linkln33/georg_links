@@ -8,7 +8,7 @@ export const structuredData = {
   "image": "https://george1.space/george1.space.logo.jpg",
   "sameAs": [
     "https://github.com/linkln33",
-    "https://linkedin.com/in/george-yovchev-27163837b"
+    "https://www.linkedin.com/in/george-spasov-new/"
   ],
   "knowsAbout": [
     "Web3 Development",

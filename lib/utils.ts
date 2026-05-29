@@ -5,6 +5,15 @@ export function cn(...inputs: ClassValue[]) {
   return twMerge(clsx(inputs))
 }
 
+/**
+ * Generate a dynamic website preview image URL.
+ * Uses a screenshot service so previews stay current without manual image uploads.
+ */
+export function getSitePreview(url: string): string {
+  // thum.io provides direct screenshot images, no API key required
+  return `https://image.thum.io/get/width/600/crop/800/noanimate/${encodeURIComponent(url)}`
+}
+
 export const skillsData = [
   { name: "Move", level: 100, color: "linear-gradient(to right, #a855f7, #ec4899)" },
   { name: "TypeScript / JavaScript", level: 95, color: "linear-gradient(to right, #6366f1, #a855f7)" },
@@ -54,7 +63,7 @@ export const projectsData = [
     image: "/nova.png",
     tech: ["Next.js", "TypeScript", "Tailwind CSS", "Framer Motion", "Vercel"],
     github: "https://github.com/linkln33/nova",
-    demo: "https://nova-bg.netlify.app",
+    demo: "https://lom.wtf/",
     featured: true
   },
   {
@@ -62,9 +71,9 @@ export const projectsData = [
     title: "Soul Links - Spiritual Connection Platform",
     description: "A spiritual and wellness platform designed to connect like-minded individuals through meaningful experiences, meditation, and personal growth journeys.",
     image: "/soul-links.png",
-    tech: ["Next.js", "TypeScript", "Tailwind CSS", "Framer Motion", "Netlify"],
+    tech: ["Next.js", "TypeScript", "Tailwind CSS", "Framer Motion", "Vercel"],
     github: "https://github.com/linkln33/soul-links",
-    demo: "https://soul-links.netlify.app",
+    demo: "https://soulmates.quest/",
     featured: true
   },
   {
@@ -77,6 +86,26 @@ export const projectsData = [
     demo: "https://brander.netlify.app",
     featured: true
   },
+  {
+    id: 7,
+    title: "Chewing Bears - Premium Store",
+    description: "A premium e-commerce store offering curated products with a focus on quality and customer experience. Built with modern web technologies for seamless shopping.",
+    image: "/chewingbears.png",
+    tech: ["Next.js", "TypeScript", "Tailwind CSS", "E-commerce", "Stripe"],
+    github: "https://github.com/linkln33/chewingbears",
+    demo: "https://chewingbears.com/",
+    featured: true
+  },
+  {
+    id: 8,
+    title: "GitHub Profile - Open Source",
+    description: "My GitHub profile showcasing 20+ open-source repositories, Web3 projects, smart contracts, and contributions to the blockchain developer community.",
+    image: "/github-profile.png",
+    tech: ["Solidity", "Rust", "Move", "TypeScript", "Web3"],
+    github: "https://github.com/linkln33",
+    demo: "https://github.com/linkln33",
+    featured: true
+  },
 ]
 
 export const socialLinks = [
@@ -87,7 +116,7 @@ export const socialLinks = [
   },
   {
     name: "LinkedIn",
-    url: "https://linkedin.com/in/george-yovchev-27163837b",
+    url: "https://www.linkedin.com/in/george-spasov-new/",
     icon: "linkedin"
   },
   {

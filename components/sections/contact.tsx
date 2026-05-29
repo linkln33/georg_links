@@ -75,6 +75,7 @@ export const Contact = () => {
   })
   const [isSubmitting, setIsSubmitting] = useState(false)
   const [submitted, setSubmitted] = useState(false)
+  const [error, setError] = useState("")
 
   const handleInputChange = (e: React.ChangeEvent<HTMLInputElement | HTMLTextAreaElement | HTMLSelectElement>) => {
     setFormData({
@@ -86,24 +87,43 @@ export const Contact = () => {
   const handleSubmit = async (e: React.FormEvent) => {
     e.preventDefault()
     setIsSubmitting(true)
-    
-    // Simulate form submission
-    await new Promise(resolve => setTimeout(resolve, 2000))
-    
-    setIsSubmitting(false)
-    setSubmitted(true)
-    
-    // Reset form after 3 seconds
-    setTimeout(() => {
-      setSubmitted(false)
-      setFormData({
-        name: "",
-        email: "",
-        subject: "",
-        message: "",
-        budget: ""
+    setError("")
+
+    const FORMSPREE_ENDPOINT = "https://formspree.io/f/xlgvzkao"
+
+    try {
+      const response = await fetch(FORMSPREE_ENDPOINT, {
+        method: "POST",
+        headers: {
+          "Accept": "application/json",
+          "Content-Type": "application/json"
+        },
+        body: JSON.stringify({
+          name: formData.name,
+          email: formData.email,
+          subject: formData.subject,
+          message: formData.message,
+          budget: formData.budget
+        })
       })
-    }, 3000)
+
+      if (response.ok) {
+        setSubmitted(true)
+        setFormData({
+          name: "",
+          email: "",
+          subject: "",
+          message: "",
+          budget: ""
+        })
+      } else {
+        setError("Something went wrong. Please try again.")
+      }
+    } catch (err) {
+      setError("Network error. Please check your connection and try again.")
+    } finally {
+      setIsSubmitting(false)
+    }
   }
 
   return (
@@ -239,6 +259,10 @@ export const Contact = () => {
                         </div>
 
 
+                        {error && (
+                          <p className="text-sm text-red-400 text-center">{error}</p>
+                        )}
+
                         <div className="mt-auto">
                           <Button
                             type="submit"
@@ -276,6 +300,14 @@ export const Contact = () => {
                         <p className="text-sm text-muted-foreground">
                           Thanks for reaching out! I&apos;ll get back to you within 24 hours.
                         </p>
+                        <Button
+                          variant="ghost"
+                          size="sm"
+                          onClick={() => setSubmitted(false)}
+                          className="text-neon-blue hover:text-neon-cyan hover:bg-neon-blue/10"
+                        >
+                          Send another message
+                        </Button>
                       </motion.div>
                     )}
                   </div>

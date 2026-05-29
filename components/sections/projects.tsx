@@ -24,6 +24,9 @@ interface ProjectCardProps {
 
 const ProjectCard = ({ project, index }: ProjectCardProps) => {
   const [isHovered, setIsHovered] = useState(false)
+  const [imgError, setImgError] = useState(false)
+
+  const hasValidImage = project.image && project.image !== '/api/placeholder/400/250' && !imgError
 
   return (
     <motion.div
@@ -39,11 +42,12 @@ const ProjectCard = ({ project, index }: ProjectCardProps) => {
         {/* Project Image */}
         <div className="relative overflow-hidden">
           <div className="h-64 relative">
-            {project.image && project.image !== '/api/placeholder/400/250' ? (
-              <img 
-                src={project.image} 
+            {hasValidImage ? (
+              <img
+                src={project.image}
                 alt={project.title}
                 className="w-full h-full object-cover"
+                onError={() => setImgError(true)}
               />
             ) : (
               <div className="w-full h-full bg-gradient-to-br from-neon-blue/20 via-neon-purple/20 to-neon-pink/20 flex items-center justify-center">

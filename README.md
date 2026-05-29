@@ -155,7 +155,7 @@ This project is open source and available under the [MIT License](LICENSE).
 
 - **Website:** [georglinks.dev](https://georglinks.dev)
 - **Email:** hello@georglinks.dev
-- **LinkedIn:** [linkedin.com/in/georglinks](https://linkedin.com/in/georglinks)
+- **LinkedIn:** [linkedin.com/in/george-spasov-new](https://www.linkedin.com/in/george-spasov-new/)
 - **GitHub:** [github.com/georglinks](https://github.com/georglinks)
 
 ---
