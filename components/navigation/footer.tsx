@@ -1,5 +1,6 @@
 "use client"
 
+import { useState, useCallback } from "react"
 import { motion } from "framer-motion"
 import { Button } from "@/components/ui/button"
 import { socialLinks } from "@/lib/utils"
@@ -29,6 +30,13 @@ const quickLinks = [
 ]
 
 export const Footer = () => {
+  const [logoError, setLogoError] = useState(false)
+
+  const handleLogoError = useCallback((e: React.SyntheticEvent<HTMLImageElement>) => {
+    console.error("Failed to load footer logo", e)
+    setLogoError(true)
+  }, [])
+
   const scrollToTop = () => {
     window.scrollTo({ top: 0, behavior: "smooth" })
   }
@@ -54,16 +62,24 @@ export const Footer = () => {
             >
               <div className="flex items-center justify-start -my-12 -mt-20" style={{ background: 'transparent' }}>
                 <div className="w-48 h-48 flex items-center justify-center" style={{ background: 'transparent' }}>
-                  <img
-                    src="/george1.space.logo.jpg"
-                    alt="Georg Links"
-                    className="w-full h-full object-contain"
-                    style={{ 
-                      background: 'transparent !important',
-                      backgroundColor: 'transparent !important',
-                      backgroundImage: 'none !important'
-                    }}
-                  />
+                  {logoError ? (
+                    <div className="flex items-center gap-2">
+                      <Code className="w-8 h-8 text-neon-blue" />
+                      <span className="text-xl font-bold bg-gradient-to-r from-neon-blue to-neon-cyan bg-clip-text text-transparent">Georg Links</span>
+                    </div>
+                  ) : (
+                    <img
+                      src="/george1.space.logo.jpg"
+                      alt="Georg Links"
+                      className="w-full h-full object-contain"
+                      onError={handleLogoError}
+                      style={{ 
+                        background: 'transparent !important',
+                        backgroundColor: 'transparent !important',
+                        backgroundImage: 'none !important'
+                      }}
+                    />
+                  )}
                 </div>
               </div>
               <p className="text-muted-foreground text-sm leading-relaxed">

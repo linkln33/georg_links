@@ -1,6 +1,6 @@
 "use client"
 
-import { useState, useEffect } from "react"
+import { useState, useEffect, useCallback } from "react"
 import { motion } from "framer-motion"
 import { Button } from "@/components/ui/button"
 import { Menu, X, Code } from "lucide-react"
@@ -15,6 +15,12 @@ const navItems = [
 export const Navbar = () => {
   const [isScrolled, setIsScrolled] = useState(false)
   const [isMobileMenuOpen, setIsMobileMenuOpen] = useState(false)
+  const [logoError, setLogoError] = useState(false)
+
+  const handleLogoError = useCallback((e: React.SyntheticEvent<HTMLImageElement>) => {
+    console.error("Failed to load navbar logo", e)
+    setLogoError(true)
+  }, [])
 
   useEffect(() => {
     const handleScroll = () => {
@@ -53,16 +59,24 @@ export const Navbar = () => {
       onClick={() => window.scrollTo({ top: 0, behavior: "smooth" })}
     >
       <div className="w-32 h-32 flex items-center justify-center" style={{ background: 'transparent' }}>
-        <img
-          src="/george1.space.logo.jpg"
-          alt="Georg Links"
-          className="w-full h-full object-contain"
-          style={{ 
-            background: 'transparent !important',
-            backgroundColor: 'transparent !important',
-            backgroundImage: 'none !important'
-          }}
-        />
+        {logoError ? (
+          <div className="flex items-center gap-2">
+            <Code className="w-6 h-6 text-neon-blue" />
+            <span className="text-lg font-bold bg-gradient-to-r from-neon-blue to-neon-cyan bg-clip-text text-transparent">GL</span>
+          </div>
+        ) : (
+          <img
+            src="/george1.space.logo.jpg"
+            alt="Georg Links"
+            className="w-full h-full object-contain"
+            onError={handleLogoError}
+            style={{ 
+              background: 'transparent !important',
+              backgroundColor: 'transparent !important',
+              backgroundImage: 'none !important'
+            }}
+          />
+        )}
       </div>
     </motion.div>
 

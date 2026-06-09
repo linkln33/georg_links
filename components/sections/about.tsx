@@ -1,5 +1,6 @@
 "use client"
 
+import { useState } from "react"
 import { motion } from "framer-motion"
 import { Card, CardContent } from "@/components/ui/card"
 import { Badge } from "@/components/ui/badge"
@@ -49,6 +50,8 @@ const achievements = [
 ]
 
 export const About = () => {
+  const [avatarError, setAvatarError] = useState(false)
+
   return (
     <section id="about" className="pt-8 lg:pt-12 pb-20 relative">
       <div className="container mx-auto px-4">
@@ -78,11 +81,21 @@ export const About = () => {
           >
             <div className="relative">
               <div className="w-96 h-96 rounded-3xl overflow-hidden border-4 border-neon-blue/50 shadow-2xl">
-                <img 
-                  src="https://github.com/linkln33.png"
-                  alt="Georg Links - Full Stack Developer"
-                  className="w-full h-full object-cover"
-                />
+                {avatarError ? (
+                  <div className="w-full h-full bg-gradient-to-br from-neon-blue/20 via-neon-purple/20 to-neon-pink/20 flex items-center justify-center">
+                    <Code className="w-16 h-16 text-neon-blue opacity-50" />
+                  </div>
+                ) : (
+                  <img 
+                    src="https://github.com/linkln33.png"
+                    alt="Georg Links - Full Stack Developer"
+                    className="w-full h-full object-cover"
+                    onError={(e) => {
+                      console.error("Failed to load profile avatar:", e)
+                      setAvatarError(true)
+                    }}
+                  />
+                )}
               </div>
               {/* Glow effect */}
               <div className="absolute inset-0 rounded-full bg-gradient-to-r from-neon-blue/20 via-neon-green/20 to-neon-pink/20 blur-xl scale-110 -z-10"></div>

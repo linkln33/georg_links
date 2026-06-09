@@ -117,9 +117,22 @@ export const Contact = () => {
           budget: ""
         })
       } else {
-        setError("Something went wrong. Please try again.")
+        let errorMessage = "Something went wrong. Please try again."
+        try {
+          const errorData = await response.json()
+          if (errorData?.errors) {
+            errorMessage = errorData.errors.map((e: { message?: string }) => e.message).filter(Boolean).join(", ") || errorMessage
+          } else if (errorData?.error) {
+            errorMessage = errorData.error
+          }
+        } catch {
+          // response body was not JSON; use default message
+        }
+        console.error("Contact form error:", response.status, errorMessage)
+        setError(errorMessage)
       }
     } catch (err) {
+      console.error("Contact form submission failed:", err)
       setError("Network error. Please check your connection and try again.")
     } finally {
       setIsSubmitting(false)
