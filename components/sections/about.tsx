@@ -3,6 +3,7 @@
 import { motion } from "framer-motion"
 import { Card, CardContent } from "@/components/ui/card"
 import { Badge } from "@/components/ui/badge"
+import { SectionHeader } from "@/components/ui/section-header"
 import { 
   Code, 
   Coins, 
@@ -52,20 +53,11 @@ export const About = () => {
   return (
     <section id="about" className="pt-8 lg:pt-12 pb-20 relative">
       <div className="container mx-auto px-4">
-        <motion.div
-          initial={{ opacity: 0, y: 50 }}
-          whileInView={{ opacity: 1, y: 0 }}
-          transition={{ duration: 0.8 }}
-          viewport={{ once: true }}
-          className="text-center mb-16"
-        >
-          <h2 className="text-4xl md:text-5xl font-bold mb-6 bg-gradient-to-r from-neon-blue to-neon-green bg-clip-text text-transparent">
-            About Me
-          </h2>
-          <p className="text-xl text-muted-foreground max-w-3xl mx-auto leading-relaxed">
-            Passionate about building intelligent consumer experiences with clean code and innovative solutions
-          </p>
-        </motion.div>
+        <SectionHeader
+          title="About Me"
+          subtitle="Passionate about building intelligent consumer experiences with clean code and innovative solutions"
+          gradient="from-neon-blue to-neon-green"
+        />
 
         <div className="grid lg:grid-cols-3 gap-12 items-start mb-16">
           {/* Left Column - Profile Picture */}

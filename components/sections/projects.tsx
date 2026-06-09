@@ -4,6 +4,7 @@ import { motion } from "framer-motion"
 import { Card, CardContent, CardHeader, CardTitle } from "@/components/ui/card"
 import { Button } from "@/components/ui/button"
 import { Badge } from "@/components/ui/badge"
+import { SectionHeader } from "@/components/ui/section-header"
 import { projectsData } from "@/lib/utils"
 import { ExternalLink, Github, Star, Eye } from "lucide-react"
 import { useState } from "react"
@@ -179,6 +180,12 @@ export const Projects = () => {
   return (
     <section id="projects" className="py-20 relative">
       <div className="container mx-auto px-4">
+        <SectionHeader
+          title="Featured Projects"
+          subtitle="A showcase of production-ready consumer apps, e-commerce platforms, and AI-powered solutions"
+          gradient="from-neon-green to-neon-cyan"
+        />
+
         <motion.div
           initial={{ opacity: 0, y: 50 }}
           whileInView={{ opacity: 1, y: 0 }}
@@ -186,13 +193,6 @@ export const Projects = () => {
           viewport={{ once: true }}
           className="text-center mb-16"
         >
-          <h2 className="text-4xl md:text-5xl font-bold mb-6 bg-gradient-to-r from-neon-green to-neon-cyan bg-clip-text text-transparent">
-            Featured Projects
-          </h2>
-          <p className="text-xl text-muted-foreground max-w-3xl mx-auto leading-relaxed mb-8">
-            A showcase of production-ready consumer apps, e-commerce platforms, and AI-powered solutions
-          </p>
-
           {/* Filter Buttons */}
           <div className="flex justify-center gap-4 mb-12">
             <Button

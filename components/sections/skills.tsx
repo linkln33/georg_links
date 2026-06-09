@@ -2,6 +2,7 @@
 
 import { motion } from "framer-motion"
 import { Card, CardContent } from "@/components/ui/card"
+import { SectionHeader } from "@/components/ui/section-header"
 import { skillsData } from "@/lib/utils"
 
 interface SkillProgressProps {
@@ -53,20 +54,11 @@ export const Skills = () => {
   return (
     <section id="skills" className="py-20 relative">
       <div className="container mx-auto px-4">
-        <motion.div
-          initial={{ opacity: 0, y: 50 }}
-          whileInView={{ opacity: 1, y: 0 }}
-          transition={{ duration: 0.8 }}
-          viewport={{ once: true }}
-          className="text-center mb-16"
-        >
-          <h2 className="text-4xl md:text-5xl font-bold mb-6 bg-gradient-to-r from-neon-pink to-neon-purple bg-clip-text text-transparent">
-            Skills & Expertise
-          </h2>
-          <p className="text-xl text-muted-foreground max-w-3xl mx-auto leading-relaxed">
-            Proficiency levels across cutting-edge technologies and frameworks
-          </p>
-        </motion.div>
+        <SectionHeader
+          title="Skills & Expertise"
+          subtitle="Proficiency levels across cutting-edge technologies and frameworks"
+          gradient="from-neon-pink to-neon-purple"
+        />
 
         <div className="grid lg:grid-cols-2 gap-12">
           {/* Left Column - Skills List */}
