@@ -3,14 +3,9 @@
 import { useState, useEffect } from "react"
 import { motion } from "framer-motion"
 import { Button } from "@/components/ui/button"
-import { Menu, X, Code } from "lucide-react"
-
-const navItems = [
-  { label: "About", href: "#about" },
-  { label: "Skills", href: "#skills" },
-  { label: "Projects", href: "#projects" },
-  { label: "Contact", href: "#contact" }
-]
+import { Logo } from "@/components/ui/logo"
+import { navItems, scrollToSection } from "@/lib/navigation"
+import { Menu, X } from "lucide-react"
 
 export const Navbar = () => {
   const [isScrolled, setIsScrolled] = useState(false)
@@ -24,9 +19,8 @@ export const Navbar = () => {
     return () => window.removeEventListener("scroll", handleScroll)
   }, [])
 
-  const scrollToSection = (href: string) => {
-    const element = document.querySelector(href)
-    element?.scrollIntoView({ behavior: "smooth" })
+  const handleNavClick = (href: string) => {
+    scrollToSection(href)
     setIsMobileMenuOpen(false)
   }
 
@@ -52,18 +46,7 @@ export const Navbar = () => {
       className="flex items-center gap-3 cursor-pointer"
       onClick={() => window.scrollTo({ top: 0, behavior: "smooth" })}
     >
-      <div className="w-32 h-32 flex items-center justify-center" style={{ background: 'transparent' }}>
-        <img
-          src="/george1.space.logo.jpg"
-          alt="Georg Links"
-          className="w-full h-full object-contain"
-          style={{ 
-            background: 'transparent !important',
-            backgroundColor: 'transparent !important',
-            backgroundImage: 'none !important'
-          }}
-        />
-      </div>
+      <Logo size={128} />
     </motion.div>
 
             {/* Desktop Navigation */}
@@ -74,7 +57,7 @@ export const Navbar = () => {
                   initial={{ opacity: 0, y: -20 }}
                   animate={{ opacity: 1, y: 0 }}
                   transition={{ duration: 0.6, delay: 0.1 * index }}
-                  onClick={() => scrollToSection(item.href)}
+                  onClick={() => handleNavClick(item.href)}
                   className="text-muted-foreground hover:text-neon-cyan transition-colors relative group"
                 >
                   {item.label}
@@ -89,7 +72,7 @@ export const Navbar = () => {
               >
                 <Button
                   variant="neon"
-                  onClick={() => scrollToSection("#contact")}
+                  onClick={() => handleNavClick("#contact")}
                   className="group"
                 >
                   Hire Me
@@ -126,7 +109,7 @@ export const Navbar = () => {
                 initial={{ opacity: 0, y: 20 }}
                 animate={{ opacity: 1, y: 0 }}
                 transition={{ duration: 0.3, delay: index * 0.1 }}
-                onClick={() => scrollToSection(item.href)}
+                onClick={() => handleNavClick(item.href)}
                 className="text-2xl font-medium text-muted-foreground hover:text-neon-cyan transition-colors"
               >
                 {item.label}
@@ -141,7 +124,7 @@ export const Navbar = () => {
               <Button
                 variant="neon"
                 size="lg"
-                onClick={() => scrollToSection("#contact")}
+                onClick={() => handleNavClick("#contact")}
                 className="group"
               >
                 Hire Me

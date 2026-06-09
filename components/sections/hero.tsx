@@ -3,7 +3,8 @@
 import { useEffect, useState } from "react"
 import { motion } from "framer-motion"
 import { Button } from "@/components/ui/button"
-import { ChevronDown, Play, Code, Terminal } from "lucide-react"
+import { scrollToSection } from "@/lib/navigation"
+import { Play, Code, Terminal } from "lucide-react"
 
 const codeSnippet = `const developer = {
   name: "Georg Links",
@@ -42,10 +43,7 @@ export const Hero = () => {
     return () => clearInterval(cursorInterval)
   }, [showCursor])
 
-  const scrollToSection = (sectionId: string) => {
-    const element = document.getElementById(sectionId)
-    element?.scrollIntoView({ behavior: "smooth" })
-  }
+
 
   return (
     <section className="min-h-[75vh] lg:h-[75vh] relative flex items-center justify-center overflow-hidden pt-20 lg:pt-0">

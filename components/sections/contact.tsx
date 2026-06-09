@@ -5,15 +5,14 @@ import { motion } from "framer-motion"
 import { Card, CardContent, CardHeader, CardTitle } from "@/components/ui/card"
 import { Button } from "@/components/ui/button"
 import { Badge } from "@/components/ui/badge"
+import { SectionHeader } from "@/components/ui/section-header"
 import { socialLinks } from "@/lib/utils"
+import { socialIcons } from "@/lib/navigation"
 import { 
   Mail, 
   Send, 
   MapPin, 
   Calendar,
-  Github,
-  Linkedin,
-  Twitter,
   Clock,
   Star,
   MessageSquare
@@ -58,12 +57,8 @@ const contactMethods = [
   }
 ]
 
-const socialIcons = {
-  github: Github,
-  linkedin: Linkedin,
-  twitter: Twitter,
-  mail: Mail
-}
+const formInputClass =
+  "w-full px-3 py-2 bg-background border border-neon-blue/30 rounded-md focus:border-neon-cyan focus:ring-1 focus:ring-neon-cyan/20 transition-colors text-foreground text-sm"
 
 export const Contact = () => {
   const [formData, setFormData] = useState({
@@ -129,20 +124,14 @@ export const Contact = () => {
   return (
     <section id="contact" className="py-20 relative">
       <div className="container mx-auto px-4">
-        <motion.div
-          initial={{ opacity: 0, y: 50 }}
-          whileInView={{ opacity: 1, y: 0 }}
-          transition={{ duration: 0.8 }}
-          viewport={{ once: true }}
+        <SectionHeader
+          title="Let's Build Together"
+          subtitle="Ready to bring your Web3 vision to life? Let's discuss your project and create something amazing."
+          gradient="from-neon-cyan to-neon-pink"
           className="text-center mb-12 lg:mb-16"
-        >
-          <h2 className="text-3xl sm:text-4xl lg:text-5xl font-bold mb-4 lg:mb-6 bg-gradient-to-r from-neon-cyan to-neon-pink bg-clip-text text-transparent leading-relaxed py-2">
-            Let&apos;s Build Together
-          </h2>
-          <p className="text-lg sm:text-xl text-muted-foreground max-w-3xl mx-auto leading-relaxed px-4">
-            Ready to bring your Web3 vision to life? Let&apos;s discuss your project and create something amazing.
-          </p>
-        </motion.div>
+          titleClassName="text-3xl sm:text-4xl lg:text-5xl font-bold mb-4 lg:mb-6 leading-relaxed py-2"
+          subtitleClassName="text-lg sm:text-xl text-muted-foreground max-w-3xl mx-auto leading-relaxed px-4"
+        />
 
         <div className="max-w-7xl mx-auto">
           <div className="grid grid-cols-1 lg:grid-cols-2 gap-8 lg:gap-12">
@@ -182,7 +171,7 @@ export const Contact = () => {
                               value={formData.name}
                               onChange={handleInputChange}
                               required
-                              className="w-full px-3 py-2 bg-background border border-neon-blue/30 rounded-md focus:border-neon-cyan focus:ring-1 focus:ring-neon-cyan/20 transition-colors text-foreground text-sm"
+                              className={formInputClass}
                               placeholder="Your name"
                             />
                           </div>
@@ -196,7 +185,7 @@ export const Contact = () => {
                               value={formData.email}
                               onChange={handleInputChange}
                               required
-                              className="w-full px-3 py-2 bg-background border border-neon-blue/30 rounded-md focus:border-neon-cyan focus:ring-1 focus:ring-neon-cyan/20 transition-colors text-foreground text-sm"
+                              className={formInputClass}
                               placeholder="your@email.com"
                             />
                           </div>
@@ -210,7 +199,7 @@ export const Contact = () => {
                             name="subject"
                             value={formData.subject}
                             onChange={handleInputChange}
-                            className="w-full px-3 py-2 bg-background border border-neon-blue/30 rounded-md focus:border-neon-cyan focus:ring-1 focus:ring-neon-cyan/20 transition-colors text-foreground text-sm"
+                            className={formInputClass}
                           >
                             <option value="">Select project type</option>
                             <option value="consumer-app">Consumer App</option>
@@ -232,7 +221,7 @@ export const Contact = () => {
                             name="budget"
                             value={formData.budget}
                             onChange={handleInputChange}
-                            className="w-full px-3 py-2 bg-background border border-neon-blue/30 rounded-md focus:border-neon-cyan focus:ring-1 focus:ring-neon-cyan/20 transition-colors text-foreground text-sm"
+                            className={formInputClass}
                           >
                             <option value="">Select budget range</option>
                             <option value="5k-15k">$5,000 - $15,000</option>
@@ -253,7 +242,7 @@ export const Contact = () => {
                             onChange={handleInputChange}
                             required
                             rows={3}
-                            className="w-full px-3 py-2 bg-background border border-neon-blue/30 rounded-md focus:border-neon-cyan focus:ring-1 focus:ring-neon-cyan/20 transition-colors text-foreground resize-none text-sm"
+                            className={`${formInputClass} resize-none`}
                             placeholder="Tell me about your project, timeline, and any specific requirements..."
                           />
                         </div>

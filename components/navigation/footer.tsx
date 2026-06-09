@@ -2,40 +2,18 @@
 
 import { motion } from "framer-motion"
 import { Button } from "@/components/ui/button"
+import { Logo } from "@/components/ui/logo"
 import { socialLinks } from "@/lib/utils"
+import { navItems, scrollToSection } from "@/lib/navigation"
 import { 
-  Github, 
-  Linkedin, 
-  Twitter, 
-  Mail, 
   Heart, 
   ArrowUp,
-  Code,
   Zap
 } from "lucide-react"
-
-const socialIcons = {
-  github: Github,
-  linkedin: Linkedin,
-  twitter: Twitter,
-  mail: Mail
-}
-
-const quickLinks = [
-  { label: "About", href: "#about" },
-  { label: "Skills", href: "#skills" },
-  { label: "Projects", href: "#projects" },
-  { label: "Contact", href: "#contact" }
-]
 
 export const Footer = () => {
   const scrollToTop = () => {
     window.scrollTo({ top: 0, behavior: "smooth" })
-  }
-
-  const scrollToSection = (href: string) => {
-    const element = document.querySelector(href)
-    element?.scrollIntoView({ behavior: "smooth" })
   }
 
   return (
@@ -53,18 +31,7 @@ export const Footer = () => {
               className="space-y-2"
             >
               <div className="flex items-center justify-start -my-12 -mt-20" style={{ background: 'transparent' }}>
-                <div className="w-48 h-48 flex items-center justify-center" style={{ background: 'transparent' }}>
-                  <img
-                    src="/george1.space.logo.jpg"
-                    alt="Georg Links"
-                    className="w-full h-full object-contain"
-                    style={{ 
-                      background: 'transparent !important',
-                      backgroundColor: 'transparent !important',
-                      backgroundImage: 'none !important'
-                    }}
-                  />
-                </div>
+                <Logo size={192} />
               </div>
               <p className="text-muted-foreground text-sm leading-relaxed">
                 Full Stack Developer specializing in AI integration,
