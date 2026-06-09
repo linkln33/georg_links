@@ -12,7 +12,11 @@ interface GlobalBackgroundProps {
 
 const GlobalBackground: React.FC<GlobalBackgroundProps> = ({ variant = 'nebula', density = 'medium' }) => {
   const particlesInit = useCallback(async (engine: Engine) => {
-    await loadSlim(engine);
+    try {
+      await loadSlim(engine);
+    } catch (err) {
+      console.error("Failed to initialize particle engine:", err);
+    }
   }, []);
 
   // Get particle count based on density

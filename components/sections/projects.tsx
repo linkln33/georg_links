@@ -47,7 +47,10 @@ const ProjectCard = ({ project, index }: ProjectCardProps) => {
                 src={project.image}
                 alt={project.title}
                 className="w-full h-full object-cover"
-                onError={() => setImgError(true)}
+                onError={(e) => {
+                  console.error(`Failed to load project image: ${project.image}`, e)
+                  setImgError(true)
+                }}
               />
             ) : (
               <div className="w-full h-full bg-gradient-to-br from-neon-blue/20 via-neon-purple/20 to-neon-pink/20 flex items-center justify-center">
