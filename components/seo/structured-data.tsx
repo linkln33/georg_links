@@ -1,15 +1,10 @@
 export const structuredData = {
   "@context": "https://schema.org",
-  "@type": "Person",
-  "name": "George Links",
-  "jobTitle": "Full Stack Developer",
+  "@type": "ProfessionalService",
+  "name": "George1.space",
   "description": "Expert Full Stack Developer with 5+ years experience building AI-powered consumer apps, e-commerce platforms, and modern web applications.",
   "url": "https://george1.space",
   "image": "https://george1.space/george1.space.logo.jpg",
-  "sameAs": [
-    "https://github.com/linkln33",
-    "https://www.linkedin.com/in/george-spasov-new/"
-  ],
   "knowsAbout": [
     "AI Integration",
     "Consumer App Development",

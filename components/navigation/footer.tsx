@@ -56,7 +56,7 @@ export const Footer = () => {
                 <div className="w-48 h-48 flex items-center justify-center" style={{ background: 'transparent' }}>
                   <img
                     src="/george1.space.logo.jpg"
-                    alt="Georg Links"
+                    alt="Performance Creative Studio"
                     className="w-full h-full object-contain"
                     style={{ 
                       background: 'transparent !important',
