@@ -14,6 +14,7 @@ import {
   Play,
   Presentation,
   Search,
+  Send,
   ShoppingBag,
   Sparkles,
   Target,
@@ -51,7 +52,7 @@ const services = [
 const packages = [
   {
     name: "3 Creative Angles",
-    price: "£20",
+    price: "£25.99",
     note: "Test three different ways to sell one product",
     features: [
       "3 vertical short-form videos",
@@ -63,7 +64,7 @@ const packages = [
   },
   {
     name: "5 Creative Angles",
-    price: "£35",
+    price: "£45.99",
     note: "A broader creative test for one product",
     features: [
       "5 vertical short-form videos",
@@ -75,7 +76,7 @@ const packages = [
   },
   {
     name: "10 Creative Angles",
-    price: "£50",
+    price: "£69.99",
     note: "A complete angle bank for active testing",
     featured: true,
     features: [
@@ -90,7 +91,7 @@ const packages = [
 
 export function MarketingSite() {
   const [menuOpen, setMenuOpen] = useState(false)
-  const [selectedPackage, setSelectedPackage] = useState("10 Creative Angles — £50")
+  const [selectedPackage, setSelectedPackage] = useState("10 Creative Angles — £69.99")
   const [status, setStatus] = useState<"idle" | "sending" | "sent" | "error">("idle")
 
   const choosePackage = (name: string) => {
@@ -331,7 +332,7 @@ export function MarketingSite() {
             <label className="form-label mt-5">Brand / website<input className="form-input" name="brand" placeholder="Your company or URL" /></label>
             <label className="form-label mt-5">What do you need?
               <select className="form-input" name="package" value={selectedPackage} onChange={event => setSelectedPackage(event.target.value)}>
-                <option>3 Creative Angles — £20</option><option>5 Creative Angles — £35</option><option>10 Creative Angles — £50</option><option>Consistent UGC creator system</option><option>Brand strategy / research / SEO / AEO</option><option>Brand-specific AI agents and skills</option><option>Shopify theme / store / funnel</option><option>Landing or product page</option><option>Marketing materials</option><option>App / marketplace / Web3 development</option><option>Custom project / ongoing partnership</option><option>Not sure yet</option>
+                <option>3 Creative Angles — £25.99</option><option>5 Creative Angles — £45.99</option><option>10 Creative Angles — £69.99</option><option>Consistent UGC creator system</option><option>Brand strategy / research / SEO / AEO</option><option>Brand-specific AI agents and skills</option><option>Shopify theme / store / funnel</option><option>Landing or product page</option><option>Marketing materials</option><option>App / marketplace / Web3 development</option><option>Custom project / ongoing partnership</option><option>Not sure yet</option>
               </select>
             </label>
             <label className="form-label mt-5">Project details<textarea className="form-input min-h-32 resize-y" name="message" required placeholder="What do you sell, what is not working, and what would a good result look like?" /></label>
@@ -345,6 +346,17 @@ export function MarketingSite() {
       <footer className="bg-[#08090B] py-10 text-white/60">
         <div className="mx-auto flex max-w-7xl flex-col justify-between gap-5 px-5 text-sm md:flex-row lg:px-8"><p>© {new Date().getFullYear()} George1.space.</p><p>Creative and development services worldwide.</p></div>
       </footer>
+
+      <a
+        href="https://t.me/Georg_Lom"
+        target="_blank"
+        rel="noreferrer"
+        aria-label="Chat directly on Telegram"
+        className="group fixed bottom-5 right-5 z-50 flex items-center gap-3 rounded-full border border-white/15 bg-[#229ED9] p-3.5 text-white shadow-2xl shadow-black/40 transition hover:-translate-y-1 hover:bg-[#31A8E0] focus:outline-none focus-visible:ring-4 focus-visible:ring-[#00D4FF]/40 sm:bottom-7 sm:right-7 sm:px-5 sm:py-4"
+      >
+        <Send className="h-5 w-5 fill-current" />
+        <span className="hidden text-sm font-black sm:inline">Chat on Telegram</span>
+      </a>
     </main>
   )
 }
