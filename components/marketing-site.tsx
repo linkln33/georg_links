@@ -10,6 +10,7 @@ import {
   Code2,
   ExternalLink,
   Instagram,
+  Linkedin,
   Menu,
   Play,
   Presentation,
@@ -348,7 +349,21 @@ export function MarketingSite() {
       </section>
 
       <footer className="bg-[#08090B] py-10 text-white/60">
-        <div className="mx-auto flex max-w-7xl flex-col justify-between gap-5 px-5 text-sm md:flex-row lg:px-8"><p>© {new Date().getFullYear()} George1.space.</p><p>Creative and development services worldwide.</p></div>
+        <div className="mx-auto flex max-w-7xl flex-col justify-between gap-5 px-5 text-sm md:flex-row md:items-center lg:px-8">
+          <p>© {new Date().getFullYear()} George1.space.</p>
+          <div className="flex flex-wrap items-center gap-5">
+            <p>Creative and development services worldwide.</p>
+            <a
+              href="https://www.linkedin.com/in/george-spasov-new"
+              target="_blank"
+              rel="noreferrer"
+              className="inline-flex items-center gap-2 font-bold text-white transition hover:text-[#00D4FF]"
+              aria-label="Connect on LinkedIn"
+            >
+              <Linkedin className="h-4 w-4" /> LinkedIn
+            </a>
+          </div>
+        </div>
       </footer>
 
       <a
