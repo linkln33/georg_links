@@ -7,19 +7,18 @@ export default function CustomHead() {
       <meta property="og:image:width" content="1200" />
       <meta property="og:image:height" content="630" />
       <meta property="og:image:type" content="image/jpeg" />
-      <meta property="og:site_name" content="George Links Portfolio" />
+      <meta property="og:site_name" content="George1.space" />
       <meta property="og:updated_time" content={new Date().toISOString()} />
       
       {/* Twitter specific meta tags */}
-      <meta name="twitter:image:alt" content="George - Full Stack Developer" />
-      <meta name="twitter:site" content="@georgelinks" />
+      <meta name="twitter:image:alt" content="Performance creative and development portfolio" />
       
       {/* Additional meta tags for better SEO */}
       <meta name="theme-color" content="#00D4FF" />
       <meta name="msapplication-TileColor" content="#00D4FF" />
       <meta name="apple-mobile-web-app-capable" content="yes" />
       <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent" />
-      <meta name="apple-mobile-web-app-title" content="George Links" />
+      <meta name="apple-mobile-web-app-title" content="Creative Studio" />
       
       {/* Preconnect to external domains for faster loading */}
       <link rel="preconnect" href="https://fonts.googleapis.com" />

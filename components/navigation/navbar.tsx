@@ -55,7 +55,7 @@ export const Navbar = () => {
       <div className="w-32 h-32 flex items-center justify-center" style={{ background: 'transparent' }}>
         <img
           src="/george1.space.logo.jpg"
-          alt="Georg Links"
+          alt="Performance Creative Studio"
           className="w-full h-full object-contain"
           style={{ 
             background: 'transparent !important',
