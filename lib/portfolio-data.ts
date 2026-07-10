@@ -48,6 +48,7 @@ export const developmentProjects: DevelopmentProject[] = [
     capabilities: ["Shopify", "E-commerce", "Product UX", "Conversion design"],
     href: "https://juicemaker.shop/",
     linkLabel: "Visit live store",
+    image: "https://juicemaker.shop/cdn/shop/files/JuiceMaker_Portable_Electric_Juicer_Fresh_Juice_Maker.png?v=1781421577",
     featured: true,
     accent: "from-[#ff9c35] to-[#ffe066]",
   },
@@ -177,4 +178,3 @@ export const developmentProjects: DevelopmentProject[] = [
     accent: "from-[#f97316] to-[#fed7aa]",
   },
 ]
-
