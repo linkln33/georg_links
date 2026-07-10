@@ -5,14 +5,15 @@ import Link from "next/link"
 import {
   ArrowRight,
   BarChart3,
+  Bot,
   Check,
   Code2,
   ExternalLink,
   Instagram,
-  Megaphone,
   Menu,
-  Palette,
   Play,
+  Presentation,
+  Search,
   ShoppingBag,
   Sparkles,
   Target,
@@ -27,79 +28,69 @@ import { CreativeCarousel } from "@/components/creative-carousel"
 const services = [
   {
     icon: Video,
-    title: "Performance creative",
-    text: "Short-form concepts, hooks, scripts, edits, and variations built for TikTok, Reels, and Meta campaigns.",
+    title: "Video ads & social content",
+    text: "Short videos that show your product from different angles. Choose one consistent AI creator, UGC-style videos, product demonstrations, or a mix for TikTok, Reels, and paid ads.",
   },
   {
     icon: Target,
-    title: "Creative strategy",
-    text: "Customer research, angles, briefs, and structured testing that turn creative output into useful commercial learning.",
-  },
-  {
-    icon: UserRound,
-    title: "UGC & brand creators",
-    text: "A consistent brand-owned creator persona for product demos, ad campaigns, social videos, and repeatable content—without depending on a new creator for every shoot.",
-  },
-  {
-    icon: Palette,
-    title: "Brand identity",
-    text: "Positioning, visual direction, messaging, campaign concepts, and practical identity systems designed to stay consistent across ads, social media, and commerce.",
+    title: "Marketing strategy & growth",
+    text: "I research your market, customers, and competitors, then turn the findings into a clear brand message, content plan, campaigns, and SEO/AEO improvements.",
   },
   {
     icon: ShoppingBag,
-    title: "E-commerce growth",
-    text: "Shopify experiences, landing pages, merchandising, and conversion improvements that help traffic become revenue.",
+    title: "Shopify stores & sales pages",
+    text: "A new Shopify store, a custom theme, improvements to your existing shop, or focused product and landing pages designed to help more visitors buy.",
   },
   {
     icon: Code2,
-    title: "Custom development",
-    text: "Custom features, applications, AI workflows, and Web3 products when an off-the-shelf solution is not enough.",
+    title: "Websites, apps & custom tools",
+    text: "Custom websites, business tools, apps, marketplaces, AI automations, integrations, and Web3 products built around what your business actually needs.",
   },
 ]
 
 const packages = [
   {
-    name: "3 Video Shorts",
+    name: "3 Creative Angles",
     price: "£20",
-    note: "A quick creative starter pack",
+    note: "Test three different ways to sell one product",
     features: [
-      "3 short-form ad creatives",
-      "Vertical, ready-to-post format",
-      "Built for TikTok, Reels, and Shorts",
-      "Product-focused hooks and pacing",
-      "Delivery scope confirmed before payment",
+      "3 vertical short-form videos",
+      "1 distinct hook and message per video",
+      "Product-focused UGC or ad style",
+      "Ready for TikTok, Reels, and Shorts",
+      "Brand assets and scope confirmed first",
     ],
   },
   {
-    name: "5 Video Shorts",
+    name: "5 Creative Angles",
     price: "£35",
-    note: "More creative angles to publish",
+    note: "A broader creative test for one product",
     features: [
-      "5 short-form ad creatives",
-      "Vertical, ready-to-post format",
-      "Built for TikTok, Reels, and Shorts",
-      "A mix of hooks and product angles",
-      "Delivery scope confirmed before payment",
+      "5 vertical short-form videos",
+      "5 different hooks, benefits, or use cases",
+      "Consistent visual and creator direction",
+      "Ready for paid or organic social",
+      "Brand assets and scope confirmed first",
     ],
   },
   {
-    name: "10 Video Shorts",
+    name: "10 Creative Angles",
     price: "£50",
-    note: "The strongest value for consistent content",
+    note: "A complete angle bank for active testing",
     featured: true,
     features: [
-      "10 short-form ad creatives",
-      "Vertical, ready-to-post format",
-      "Built for TikTok, Reels, and Shorts",
-      "Varied hooks, pacing, and product angles",
-      "Delivery scope confirmed before payment",
+      "10 vertical short-form videos",
+      "10 distinct hooks, objections, or use cases",
+      "Consistent brand or UGC creator direction",
+      "A useful base for campaign testing",
+      "Brand assets and scope confirmed first",
     ],
   },
 ]
 
 export function MarketingSite() {
   const [menuOpen, setMenuOpen] = useState(false)
-  const [selectedPackage, setSelectedPackage] = useState("10 Video Shorts — £50")
+  const [selectedPackage, setSelectedPackage] = useState("10 Creative Angles — £50")
   const [status, setStatus] = useState<"idle" | "sending" | "sent" | "error">("idle")
 
   const choosePackage = (name: string) => {
@@ -173,7 +164,7 @@ export function MarketingSite() {
               TO SALE.
             </h1>
             <p className="mt-8 max-w-2xl text-lg leading-8 text-white/70 md:text-xl">
-              A creative marketing partner for brands that need ad creatives, UGC-style creator systems, identity, social growth, and conversion-focused digital experiences.
+              An AI creative and commerce partner for brands that need content, strategy, conversion-focused storefronts, and the technology to grow.
             </p>
             <div className="mt-10 flex flex-col gap-3 sm:flex-row">
               <a href="#packages" className="sera-shimmer-button inline-flex items-center justify-center gap-2 rounded-full bg-[#00D4FF] px-7 py-4 font-bold text-[#0B0C0E] transition hover:-translate-y-1 hover:bg-[#00FF88]">
@@ -213,10 +204,10 @@ export function MarketingSite() {
       <section id="services" className="mx-auto max-w-7xl px-5 py-24 text-white lg:px-8">
         <div className="mb-14 grid gap-5 lg:grid-cols-2">
           <div>
-            <p className="section-kicker">One connected growth system</p>
-            <h2 className="section-title">The ad and the experience after the click.</h2>
+            <p className="section-kicker">What I can help you with</p>
+            <h2 className="section-title">Marketing, content, stores, and technology—all in one place.</h2>
           </div>
-          <p className="max-w-xl self-end text-lg leading-8 text-white/60">We connect creative, customer psychology, brand identity, e-commerce, and development so every part of the customer journey supports the sale.</p>
+          <p className="max-w-xl self-end text-lg leading-8 text-white/60">You can hire me for one clear job—such as a set of videos or a landing page—or for ongoing help growing your brand. Tell me what you sell and what you want to improve, and I will recommend a practical next step.</p>
         </div>
         <div className="grid gap-px overflow-hidden rounded-[2rem] border border-white/10 bg-white/10 md:grid-cols-2">
           {services.map((service, index) => (
@@ -232,17 +223,17 @@ export function MarketingSite() {
       <section className="border-y border-white/10 bg-[#101216] py-24 text-white">
         <div className="mx-auto grid max-w-7xl gap-14 px-5 lg:grid-cols-[.9fr_1.1fr] lg:px-8">
           <div>
-            <p className="section-kicker">More than a video supplier</p>
-            <h2 className="section-title">Your creative marketing partner.</h2>
-            <p className="mt-6 max-w-xl text-lg leading-8 text-white/60">George1.space works as an independent creative agency: shaping the brand, building the creator, producing the campaign, and improving what happens after the click.</p>
-            <a href="#contact" className="mt-9 inline-flex items-center gap-2 rounded-full bg-[#00d4ff] px-6 py-4 font-black text-[#0b0c0e] transition hover:bg-[#00ff88]">Build a brand system <ArrowRight className="h-4 w-4" /></a>
+            <p className="section-kicker">More ways I can support your brand</p>
+            <h2 className="section-title">Not sure exactly what you need? That is fine.</h2>
+            <p className="mt-6 max-w-xl text-lg leading-8 text-white/60">Tell me about your product, your customers, and what is currently not working. I can help shape the idea, create the marketing materials, and build the pages or tools needed to put it into action.</p>
+            <a href="#contact" className="mt-9 inline-flex items-center gap-2 rounded-full bg-[#00d4ff] px-6 py-4 font-black text-[#0b0c0e] transition hover:bg-[#00ff88]">Tell me about your project <ArrowRight className="h-4 w-4" /></a>
           </div>
           <div className="grid gap-4 sm:grid-cols-2">
             {[
-              { icon: UserRound, title: "Brand-owned creator", text: "A distinctive on-camera or virtual persona your brand can use consistently across campaigns." },
-              { icon: Video, title: "UGC-style production", text: "Native-looking demonstrations, hooks, stories, and variations built for paid and organic social." },
-              { icon: Palette, title: "Identity & direction", text: "A coherent visual language, tone of voice, positioning, and campaign system." },
-              { icon: Megaphone, title: "Ongoing marketing", text: "Creative planning, content production, testing ideas, and digital execution with one partner." },
+              { icon: UserRound, title: "Your own AI brand creator", text: "I can create a recognizable virtual person for your brand and use the same face, style, and personality across future videos and ads." },
+              { icon: Search, title: "Market research & search visibility", text: "Find out what customers want, what competitors are doing, and how your brand can appear more often in Google and AI-generated answers." },
+              { icon: Bot, title: "AI helpers trained for your brand", text: "Custom agents and reusable skills that understand your brand and help with research, content, customer support, or everyday business tasks." },
+              { icon: Presentation, title: "All your marketing materials", text: "Banners, videos, presentations, Amazon product listings, campaign pages, social posts, and other materials your business needs to sell." },
             ].map(item => (
               <article key={item.title} className="rounded-[1.5rem] border border-white/10 bg-white/[.03] p-6">
                 <item.icon className="h-7 w-7 text-[#00d4ff]" />
@@ -269,7 +260,7 @@ export function MarketingSite() {
       </section>
 
       <section id="packages" className="mx-auto max-w-7xl px-5 py-24 text-white lg:px-8">
-        <div className="mx-auto mb-14 max-w-3xl text-center"><p className="section-kicker">Start small. Learn fast.</p><h2 className="section-title">Clear ways to work together.</h2><p className="mt-5 text-white/60">Launch pricing for the first client partnerships. Final scope is confirmed before payment.</p></div>
+        <div className="mx-auto mb-14 max-w-3xl text-center"><p className="section-kicker">AI video angle packs</p><h2 className="section-title">One product. Multiple reasons to care.</h2><p className="mt-5 text-white/60">An angle is a distinct way to present the same product: a different hook, benefit, problem, use case, objection, or audience. Each angle is delivered as its own vertical video.</p></div>
         <div className="grid gap-5 lg:grid-cols-3">
           {packages.map((item) => (
             <article key={item.name} className={`relative flex flex-col rounded-[2rem] border p-7 lg:p-8 ${item.featured ? "border-[#8000FF] bg-gradient-to-b from-[#171020] to-[#0B0C0E] text-white shadow-2xl shadow-[#8000FF]/15" : "border-white/15 bg-white/[.03]"}`}>
@@ -284,7 +275,11 @@ export function MarketingSite() {
             </article>
           ))}
         </div>
-        <p className="mt-6 text-center text-sm text-white/50">Worldwide projects can request a locally scoped proposal.</p>
+        <div className="mt-8 rounded-[1.5rem] border border-white/10 bg-white/[.03] p-6 text-center">
+          <p className="font-black">Need a recurring creator, full campaign, or another type of deliverable?</p>
+          <p className="mt-2 text-sm text-white/55">Creator development, strategy, Shopify, marketing assets, and software are custom-scoped after a short inquiry.</p>
+          <button onClick={() => choosePackage("Custom project / ongoing partnership")} className="mt-5 inline-flex items-center gap-2 font-black text-[#00D4FF]">Request a proposal <ArrowRight className="h-4 w-4" /></button>
+        </div>
       </section>
 
       <section className="border-y border-white/10 bg-[#101216] py-24">
@@ -336,7 +331,7 @@ export function MarketingSite() {
             <label className="form-label mt-5">Brand / website<input className="form-input" name="brand" placeholder="Your company or URL" /></label>
             <label className="form-label mt-5">What do you need?
               <select className="form-input" name="package" value={selectedPackage} onChange={event => setSelectedPackage(event.target.value)}>
-                <option>3 Video Shorts — £20</option><option>5 Video Shorts — £35</option><option>10 Video Shorts — £50</option><option>UGC / brand creator system</option><option>Brand identity</option><option>Ongoing marketing partnership</option><option>Shopify / CRO project</option><option>Custom development</option><option>Not sure yet</option>
+                <option>3 Creative Angles — £20</option><option>5 Creative Angles — £35</option><option>10 Creative Angles — £50</option><option>Consistent UGC creator system</option><option>Brand strategy / research / SEO / AEO</option><option>Brand-specific AI agents and skills</option><option>Shopify theme / store / funnel</option><option>Landing or product page</option><option>Marketing materials</option><option>App / marketplace / Web3 development</option><option>Custom project / ongoing partnership</option><option>Not sure yet</option>
               </select>
             </label>
             <label className="form-label mt-5">Project details<textarea className="form-input min-h-32 resize-y" name="message" required placeholder="What do you sell, what is not working, and what would a good result look like?" /></label>
