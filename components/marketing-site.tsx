@@ -106,10 +106,14 @@ export function MarketingSite() {
     const data = Object.fromEntries(new FormData(form).entries())
 
     try {
-      const response = await fetch("https://formspree.io/f/xlgvzkao", {
+      const response = await fetch("https://formsubmit.co/ajax/junginu763@gmail.com", {
         method: "POST",
         headers: { Accept: "application/json", "Content-Type": "application/json" },
-        body: JSON.stringify(data),
+        body: JSON.stringify({
+          ...data,
+          _subject: "New project inquiry from George1.space",
+          _template: "table",
+        }),
       })
       if (!response.ok) throw new Error("Unable to send")
       form.reset()
@@ -338,7 +342,7 @@ export function MarketingSite() {
             <label className="form-label mt-5">Project details<textarea className="form-input min-h-32 resize-y" name="message" required placeholder="What do you sell, what is not working, and what would a good result look like?" /></label>
             <button disabled={status === "sending"} className="mt-6 inline-flex w-full items-center justify-center gap-2 rounded-full bg-black px-6 py-4 font-black text-white hover:bg-[#2c2c2c] disabled:opacity-50">{status === "sending" ? "Sending…" : "Send project inquiry"}<ArrowRight className="h-4 w-4" /></button>
             {status === "sent" && <p className="mt-4 text-center text-sm font-bold text-green-700">Thanks—your inquiry is in. We’ll reply shortly.</p>}
-            {status === "error" && <p className="mt-4 text-center text-sm font-bold text-red-700">The form could not send. Email hello@georglinks.dev instead.</p>}
+            {status === "error" && <p className="mt-4 text-center text-sm font-bold text-red-700">The form could not send. Email <a className="underline" href="mailto:junginu763@gmail.com">junginu763@gmail.com</a> instead.</p>}
           </form>
         </div>
       </section>
