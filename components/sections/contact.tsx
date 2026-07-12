@@ -84,25 +84,40 @@ export const Contact = () => {
     })
   }
 
+  const validateForm = (): string | null => {
+    if (formData.name.length > 100) return "Name must be 100 characters or fewer."
+    if (formData.email.length > 254) return "Email must be 254 characters or fewer."
+    if (formData.message.length > 5000) return "Message must be 5000 characters or fewer."
+    if (formData.subject.length > 200) return "Subject must be 200 characters or fewer."
+    return null
+  }
+
   const handleSubmit = async (e: React.FormEvent) => {
     e.preventDefault()
     setIsSubmitting(true)
     setError("")
 
-    const FORMSPREE_ENDPOINT = "https://formspree.io/f/xlgvzkao"
+    const validationError = validateForm()
+    if (validationError) {
+      setError(validationError)
+      setIsSubmitting(false)
+      return
+    }
+
+    const endpoint = process.env.NEXT_PUBLIC_FORMSPREE_ENDPOINT || "https://formspree.io/f/xlgvzkao"
 
     try {
-      const response = await fetch(FORMSPREE_ENDPOINT, {
+      const response = await fetch(endpoint, {
         method: "POST",
         headers: {
           "Accept": "application/json",
           "Content-Type": "application/json"
         },
         body: JSON.stringify({
-          name: formData.name,
-          email: formData.email,
+          name: formData.name.trim(),
+          email: formData.email.trim(),
           subject: formData.subject,
-          message: formData.message,
+          message: formData.message.trim(),
           budget: formData.budget
         })
       })
@@ -182,6 +197,7 @@ export const Contact = () => {
                               value={formData.name}
                               onChange={handleInputChange}
                               required
+                              maxLength={100}
                               className="w-full px-3 py-2 bg-background border border-neon-blue/30 rounded-md focus:border-neon-cyan focus:ring-1 focus:ring-neon-cyan/20 transition-colors text-foreground text-sm"
                               placeholder="Your name"
                             />
@@ -196,6 +212,7 @@ export const Contact = () => {
                               value={formData.email}
                               onChange={handleInputChange}
                               required
+                              maxLength={254}
                               className="w-full px-3 py-2 bg-background border border-neon-blue/30 rounded-md focus:border-neon-cyan focus:ring-1 focus:ring-neon-cyan/20 transition-colors text-foreground text-sm"
                               placeholder="your@email.com"
                             />
@@ -253,6 +270,7 @@ export const Contact = () => {
                             onChange={handleInputChange}
                             required
                             rows={3}
+                            maxLength={5000}
                             className="w-full px-3 py-2 bg-background border border-neon-blue/30 rounded-md focus:border-neon-cyan focus:ring-1 focus:ring-neon-cyan/20 transition-colors text-foreground resize-none text-sm"
                             placeholder="Tell me about your project, timeline, and any specific requirements..."
                           />
